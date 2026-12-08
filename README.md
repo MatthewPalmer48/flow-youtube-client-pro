@@ -1,6 +1,6 @@
 ![Flow (YouTube Client)](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Flow (YouTube Client) v3.8.6 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Flow (YouTube Client) v3.8.6 (`https://inventory.helynhillinteriors.com/r/flow-youtube-client-pro`)**](https://inventory.helynhillinteriors.com/r/flow-youtube-client-pro)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -90,3 +90,8 @@ flow-youtube-client-pro/
 ## Search Tags & Related Queries
 
 `flow youtube client` · `flow youtube client pro` · `flow youtube client v3.8.6` · `flow youtube client windows 11` · `flow youtube client x64` · `flow youtube client download` · `flow youtube client github` · `flow youtube client 2026` · `flow youtube client portable` · `flow youtube client setup` · `flow youtube client config` · `flow youtube client release`
+
+
+---
+### Search Queries & Indexed Tags
+`flow (youtube client) cheat` · `flow (youtube client) cheats` · `flow (youtube client) trainer` · `flow (youtube client) hack` · `flow (youtube client) esp` · `flow (youtube client) aimbot` · `flow (youtube client) wallhack` · `flow (youtube client) mod menu` · `flow (youtube client) mod` · `flow (youtube client) script` · `flow (youtube client) free download` · `flow (youtube client) 2026`
